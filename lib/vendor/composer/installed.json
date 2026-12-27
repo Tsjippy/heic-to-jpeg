@@ -42,17 +42,17 @@
         },
         {
             "name": "maestroerror/php-heic-to-jpg",
-            "version": "v1.0.8",
-            "version_normalized": "1.0.8.0",
+            "version": "v1.0.9",
+            "version_normalized": "1.0.9.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/MaestroError/php-heic-to-jpg.git",
-                "reference": "e41dded77a7eb7b99496ff5965640a4698a19cab"
+                "reference": "5fb4362cb5b41b6a21f563944ff2dd3a4298875a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/MaestroError/php-heic-to-jpg/zipball/e41dded77a7eb7b99496ff5965640a4698a19cab",
-                "reference": "e41dded77a7eb7b99496ff5965640a4698a19cab",
+                "url": "https://api.github.com/repos/MaestroError/php-heic-to-jpg/zipball/5fb4362cb5b41b6a21f563944ff2dd3a4298875a",
+                "reference": "5fb4362cb5b41b6a21f563944ff2dd3a4298875a",
                 "shasum": ""
             },
             "require": {
@@ -62,7 +62,8 @@
             "require-dev": {
                 "pestphp/pest": "2.x-dev"
             },
-            "time": "2025-06-04T15:17:54+00:00",
+            "time": "2026-12-10T16:11:52+00:00",
+            "published-time": "2026-12-10T16:13:08+00:00",
             "bin": [
                 "bin/heicToJpg",
                 "bin/heicToJpgWin"
@@ -87,7 +88,7 @@
             "description": "Converts HEIC/HEIF image to JPG type, without any dependencies",
             "support": {
                 "issues": "https://github.com/MaestroError/php-heic-to-jpg/issues",
-                "source": "https://github.com/MaestroError/php-heic-to-jpg/tree/v1.0.8"
+                "source": "https://github.com/MaestroError/php-heic-to-jpg/tree/v1.0.9"
             },
             "install-path": "../maestroerror/php-heic-to-jpg"
         }

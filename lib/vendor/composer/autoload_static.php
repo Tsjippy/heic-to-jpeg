@@ -7,14 +7,14 @@ namespace Composer\Autoload;
 class ComposerStaticInita444b75c442173196cdbd371ed345a79
 {
     public static $prefixLengthsPsr4 = array (
-        'M' => 
+        'M' =>
         array (
             'Maestroerror\\' => 13,
         ),
     );
 
     public static $prefixDirsPsr4 = array (
-        'Maestroerror\\' => 
+        'Maestroerror\\' =>
         array (
             0 => __DIR__ . '/..' . '/maestroerror/php-heic-to-jpg/src',
         ),

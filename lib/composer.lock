@@ -41,20 +41,21 @@
                 "issues": "https://github.com/MaestroError/heif-converter-image/issues",
                 "source": "https://github.com/MaestroError/heif-converter-image/tree/0.2"
             },
-            "time": "2023-06-23T18:10:40+00:00"
+            "time": "2023-06-23T18:10:40+00:00",
+            "published-time": "2023-06-23T18:25:02+00:00"
         },
         {
             "name": "maestroerror/php-heic-to-jpg",
-            "version": "v1.0.8",
+            "version": "v1.0.9",
             "source": {
                 "type": "git",
                 "url": "https://github.com/MaestroError/php-heic-to-jpg.git",
-                "reference": "e41dded77a7eb7b99496ff5965640a4698a19cab"
+                "reference": "5fb4362cb5b41b6a21f563944ff2dd3a4298875a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/MaestroError/php-heic-to-jpg/zipball/e41dded77a7eb7b99496ff5965640a4698a19cab",
-                "reference": "e41dded77a7eb7b99496ff5965640a4698a19cab",
+                "url": "https://api.github.com/repos/MaestroError/php-heic-to-jpg/zipball/5fb4362cb5b41b6a21f563944ff2dd3a4298875a",
+                "reference": "5fb4362cb5b41b6a21f563944ff2dd3a4298875a",
                 "shasum": ""
             },
             "require": {
@@ -87,18 +88,19 @@
             "description": "Converts HEIC/HEIF image to JPG type, without any dependencies",
             "support": {
                 "issues": "https://github.com/MaestroError/php-heic-to-jpg/issues",
-                "source": "https://github.com/MaestroError/php-heic-to-jpg/tree/v1.0.8"
+                "source": "https://github.com/MaestroError/php-heic-to-jpg/tree/v1.0.9"
             },
-            "time": "2025-06-04T15:17:54+00:00"
+            "time": "2026-12-10T16:11:52+00:00",
+            "published-time": "2026-12-10T16:13:08+00:00"
         }
     ],
     "packages-dev": [],
     "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": [],
+    "stability-flags": {},
     "prefer-stable": false,
     "prefer-lowest": false,
-    "platform": [],
-    "platform-dev": [],
-    "plugin-api-version": "2.6.0"
+    "platform": {},
+    "platform-dev": {},
+    "plugin-api-version": "2.11.0"
 }
