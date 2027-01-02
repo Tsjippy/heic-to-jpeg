@@ -7,7 +7,7 @@ use TSJIPPY;
 /**
  * Plugin Name:          Tsjippy HEIC Converter
  * Description:          This plugin will automatically convert heic pictures to jpeg pictures to use in webpages.
- * Version:              10.8.2
+ * Version:              10.8.3
  * Author:               Ewald Harmsen
  * AuthorURI:            harmsenopmissie.nl
  * Requires at least:    7.0
